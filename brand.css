@@ -1,0 +1,111 @@
+/* Al-Manar Digital Studio — brand layer
+   Palette: Royal Purple #4B1D96 · Violet #7A3FF2 · Tech Cyan #00D4D4 · Lavender #F2F0FF · Deep Navy #1A1A2E
+   Type: Tajawal (Arabic) · Montserrat (English)
+   Loaded after styles.css so it only re-themes, never restructures. */
+
+:root {
+  --mn-royal: #4B1D96;
+  --mn-violet: #7A3FF2;
+  --mn-cyan: #00D4D4;
+  --mn-lavender: #F2F0FF;
+  --mn-navy: #1A1A2E;
+
+  /* surfaces */
+  --ds-background-1: #FFFFFF;
+  --ds-background-2: #F2F0FF;
+  --ds-background-3: #E2DBFA;
+  --ds-muted: #EAE5FC;
+
+  /* ink */
+  --ds-foreground-1: #1A1A2E;
+  --ds-foreground-2: rgb(26 26 46 / 0.74);
+  --ds-foreground-3: rgb(26 26 46 / 0.56);
+  --ds-foreground-4: rgb(75 29 150 / 0.18);
+  --ds-foreground-5: rgb(75 29 150 / 0.06);
+  --ds-border: rgb(75 29 150 / 0.18);
+  --ds-hairline: rgb(75 29 150 / 0.12);
+
+  /* actions */
+  --ds-primary: #4B1D96;
+  --ds-on-primary: #FFFFFF;
+  --ds-success: #0E8F8F;
+  --ds-success-wash: rgb(0 212 212 / 0.12);
+  --ds-teal: #00D4D4;
+  --ds-hover-strong: color-mix(in srgb, #4B1D96 10%, transparent);
+  --ds-hover-red: color-mix(in srgb, #ED313E 5%, transparent);
+  --ds-scrim: rgb(26 26 46 / 0.45);
+  --ds-ring: 0 0 0 1px rgb(75 29 150 / 0.08);
+  --ds-shadow-control: 0 1px 2px color-mix(in srgb, #1A1A2E 6%, transparent);
+
+  /* type */
+  --ds-font-text: "Tajawal", "Montserrat", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --ds-font-display: "Tajawal", "Montserrat", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --file-font-scripts: "Tajawal", "Montserrat", "Noto Sans Arabic", "Noto Color Emoji";
+}
+
+html[lang="en"] {
+  --ds-font-text: "Montserrat", "Tajawal", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --ds-font-display: "Montserrat", "Tajawal", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+body { background: var(--ds-page); }
+
+.file-card { font-weight: 400; }
+
+.file-title,
+.file-group-heading,
+.file-strong { font-weight: 700; }
+
+.file-group-label {
+  color: var(--mn-royal);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.file-row-value.file-known { color: var(--mn-royal); font-weight: 700; }
+
+a { color: var(--mn-royal); }
+
+.file-nav a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--mn-violet); }
+
+.file-button[data-variant="primary"] {
+  background: var(--mn-royal);
+  border-color: var(--mn-royal);
+  color: #FFFFFF;
+}
+.file-button[data-variant="primary"]:hover {
+  background: #3D1579;
+  border-color: #3D1579;
+}
+
+.file-step-n {
+  background: var(--mn-lavender);
+  color: var(--mn-royal);
+  font-weight: 700;
+}
+
+/* header lockup */
+.mn-brand {
+  margin: 0 0 -26px;
+  display: flex;
+  align-items: center;
+}
+.mn-brand-link {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  text-decoration: none;
+}
+.mn-brand img {
+  display: block;
+  height: 56px;
+  width: auto;
+  max-width: 100%;
+}
+@media (max-width: 600px) {
+  .mn-brand { margin-bottom: -18px; }
+  .mn-brand img { height: 44px; }
+}
+
+/* keep the logo figure a sensible size */
+.file-figure img { max-height: 320px; background: transparent; }
