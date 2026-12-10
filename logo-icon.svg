@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Almanar Digital Studio">
+  <defs>
+    <linearGradient id="bg" x1="0.1" y1="0" x2="0.45" y2="1">
+      <stop offset="0" stop-color="#7A3FF2"/>
+      <stop offset="0.45" stop-color="#4B1D96"/>
+      <stop offset="1" stop-color="#1B0742"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9A63FF" stop-opacity="0.32"/>
+      <stop offset="0.6" stop-color="#7A3FF2" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#7A3FF2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0" stop-color="#00B8E8"/>
+      <stop offset="1" stop-color="#00D4D4"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0" stop-color="#1E5BF0"/>
+      <stop offset="1" stop-color="#2E7BF5"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.4" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="512" height="512" rx="100" ry="100"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+      <rect width="512" height="512" fill="url(#bg)"/>
+      <ellipse cx="250" cy="240" rx="200" ry="185" fill="url(#glow)"/>
+      <path d="M 292 512 C 372 498 452 462 512 414 L 512 512 Z" fill="url(#wave2)"/>
+      <path d="M 358 512 C 424 494 472 456 512 386" fill="none" stroke="url(#wave)" stroke-width="68" stroke-linecap="butt"/>
+      <path d="M 266 204 L 512 142 L 512 252 L 266 228 Z" fill="url(#beam)" opacity="0.7"/>
+      <path d="M 100 344 L 254 90 L 414 388" fill="none" stroke="#FFFFFF" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+      
+      <g fill="#FFFFFF">
+        <path d="M 233 338 L 240 246 L 276 246 L 283 338 Z"/>
+        <rect x="227" y="236" width="62" height="11" rx="3"/>
+        <rect x="241" y="212" width="34" height="24" rx="2"/>
+        <path d="M 236 212 L 258 190 L 280 212 Z"/>
+        <rect x="255" y="182" width="6" height="9" rx="2"/>
+      </g>
+      <g fill="#1B0742">
+        <rect x="241" y="264" width="34" height="3.5" opacity="0.8"/>
+        <rect x="239" y="292" width="38" height="3.5" opacity="0.8"/>
+        <rect x="251" y="318" width="14" height="20" rx="2"/>
+        <rect x="248" y="220" width="7" height="12" rx="1"/>
+        <rect x="261" y="220" width="7" height="12" rx="1"/>
+      </g>
+      <path d="M 127 231 C 92 268 64 316 60 352 C 57 384 80 402 112 406 C 168 412 232 386 282 350 C 302 335 320 324 332 317 C 312 331 288 349 252 366 C 202 389 152 400 112 396 C 86 393 72 372 76 342 C 81 310 104 268 127 231 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
